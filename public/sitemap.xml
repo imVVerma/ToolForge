@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://toolforge.vercel.app/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://toolforge.vercel.app/category/writing</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://toolforge.vercel.app/category/security</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://toolforge.vercel.app/category/utilities</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://toolforge.vercel.app/category/design</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://toolforge.vercel.app/category/calculators</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://toolforge.vercel.app/category/conversion</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://toolforge.vercel.app/category/developer</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://toolforge.vercel.app/category/images</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://toolforge.vercel.app/category/pdf</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://toolforge.vercel.app/word-counter</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://toolforge.vercel.app/password-generator</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://toolforge.vercel.app/qr-code-generator</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://toolforge.vercel.app/color-picker</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://toolforge.vercel.app/percentage-calculator</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://toolforge.vercel.app/emi-calculator</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://toolforge.vercel.app/gst-calculator</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://toolforge.vercel.app/sip-calculator</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://toolforge.vercel.app/unit-converter</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://toolforge.vercel.app/json-formatter</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://toolforge.vercel.app/base64-encoder-decoder</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://toolforge.vercel.app/hash-uuid-generator</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://toolforge.vercel.app/image-converter</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://toolforge.vercel.app/image-compressor</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://toolforge.vercel.app/image-resizer</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://toolforge.vercel.app/image-cropper</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://toolforge.vercel.app/heic-to-jpg-png</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://toolforge.vercel.app/images-to-pdf</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://toolforge.vercel.app/pdf-merger</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://toolforge.vercel.app/pdf-splitter</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://toolforge.vercel.app/rotate-delete-pdf-pages</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://toolforge.vercel.app/pdf-to-images</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://toolforge.vercel.app/exif-viewer-remover</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+</urlset>
