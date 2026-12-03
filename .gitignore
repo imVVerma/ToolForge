@@ -1,9 +1,11 @@
 node_modules/
 dist/
 .vercel/
+.wrangler/
 .env
 .env.*
 !.env.example
+.dev.vars*
 *.tsbuildinfo
 vite.config.js
 vite.config.d.ts
